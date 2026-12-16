@@ -153,4 +153,11 @@ document.addEventListener("DOMContentLoaded", () => {
       kartyak.push(kartya);
     });
   }
+
+  function statisztika(lista) {
+    osszesErtek.textContent = osszesTerulet(lista) + " ha";
+  }
+
+  parkok(aktualisLista);
+  statisztika(aktualisLista);
 });
