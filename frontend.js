@@ -32,10 +32,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const vezerlo = document.createElement("div");
   vezerlo.classList.add("vezerlo");
+  vezerlo.style.border = "1px solid black";
+  vezerlo.style.borderRadius = '0.5em'; 
+  vezerlo.style.marginLeft = '50rem';
+  vezerlo.style.marginRight = '50rem';
+  vezerlo.style.marginBottom ='2rem';
+  vezerlo.style.marginTop ='2rem';
+  vezerlo.style.padding = '24px 16px';
 
   const regioValaszto = document.createElement("select");
   regioValaszto.style.display = "block";
-  regioValaszto.style.margin = "0 auto"
+  regioValaszto.style.margin = "0 auto";
+  regioValaszto.style.marginBottom = "10px";
+
   const opciok = [
     { szoveg: "Összes régió", ertek: "osszes" },
     { szoveg: "Alföld", ertek: "Alföld" },
@@ -55,6 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
   novekvoGomb.textContent = "Terület szerint növekvő";
   novekvoGomb.style.display = "block";
   novekvoGomb.style.margin = "0 auto";
+  novekvoGomb.style.marginBottom = "10px";
 
 
   const csokkenoGomb = document.createElement("button");
@@ -64,6 +74,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   vezerlo.append(regioValaszto, novekvoGomb, csokkenoGomb);
   container.append(vezerlo);
+
+
 
   novekvoGomb.addEventListener("click", () => {
     aktualisLista = rendezNovekvo(aktualisLista);
@@ -75,10 +87,12 @@ document.addEventListener("DOMContentLoaded", () => {
     parkokMegjelenitese(aktualisLista);
   });
 
+  const statDiv = document.createElement("div");
+  statDiv.classList.add("statisztika");
+  container.append(statDiv);
 
+  const cardContainer = document.createElement("div");
+  cardContainer.classList.add("cards-container");
+  container.append(cardContainer);
 
-  
 });
-
-
-
