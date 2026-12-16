@@ -83,6 +83,45 @@ document.addEventListener("DOMContentLoaded", () => {
   cardContainer.classList.add("cards-container");
   container.append(cardContainer);
 
+  // - Statisztika rész
+  const statCim = document.createElement("h2");
+  statCim.textContent = "Statisztika";
+  statDiv.append(statCim);
+
+  // Össz terület
+  const osszesKartya = document.createElement("div");
+  osszesKartya.classList.add("statKartya");
+  const osszesCim = document.createElement("h3");
+  osszesCim.textContent = "Összes terület";
+  const osszesErtek = document.createElement("p");
+  osszesKartya.append(osszesCim, osszesErtek);
+
+  // Átlag terület
+  const atlagKartya = document.createElement("div");
+  atlagKartya.classList.add("statKartya");
+  const atlagCim = document.createElement("h3");
+  atlagCim.textContent = "Átlagos terület";
+  const atlagErtek = document.createElement("p");
+  atlagKartya.append(atlagCim, atlagErtek);
+
+  // Legrégebbi park
+  const regiKartya = document.createElement("div");
+  regiKartya.classList.add("statKartya");
+  const regiCim = document.createElement("h3");
+  regiCim.textContent = "Legrégebbi park";
+  const regiErtek = document.createElement("p");
+  regiKartya.append(regiCim, regiErtek);
+
+  // Legnagyobb park
+  const legnagyobbKartya = document.createElement("div");
+  legnagyobbKartya.classList.add("statKartya");
+  const legnagyobbCim = document.createElement("h3");
+  legnagyobbCim.textContent = "Legnagyobb park";
+  const legnagyobbErtek = document.createElement("p");
+  legnagyobbKartya.append(legnagyobbCim, legnagyobbErtek);
+
+  statDiv.append(osszesKartya, atlagKartya, regiKartya, legnagyobbKartya);
+
 
   novekvoGomb.addEventListener("click", () => {
     aktualisLista = rendezNovekvo(aktualisLista);
