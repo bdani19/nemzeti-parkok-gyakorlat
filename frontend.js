@@ -22,28 +22,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const foCim = document.createElement("h1");
   foCim.textContent = "Magyarország Nemzeti Parkjai";
-  foCim.style.textAlign = "center";
+  foCim.classList.add("foCim");
   container.append(foCim);
 
   const alCim = document.createElement("h3");
   alCim.textContent = "Interaktív elemző és adatlap";
-  alCim.style.textAlign = "center";
-  container.append(alCim)
+  alCim.classList.add("alCim");
+  container.append(alCim);
+
+  const hr = document.createElement("hr");
+  container.append(hr);
 
   const vezerlo = document.createElement("div");
   vezerlo.classList.add("vezerlo");
-  vezerlo.style.border = "1px solid black";
-  vezerlo.style.borderRadius = '0.5em'; 
-  vezerlo.style.marginLeft = '50rem';
-  vezerlo.style.marginRight = '50rem';
-  vezerlo.style.marginBottom ='2rem';
-  vezerlo.style.marginTop ='2rem';
-  vezerlo.style.padding = '24px 16px';
 
   const regioValaszto = document.createElement("select");
-  regioValaszto.style.display = "block";
-  regioValaszto.style.margin = "0 auto";
-  regioValaszto.style.marginBottom = "10px";
+  regioValaszto.classList.add("regioValaszto");
 
   const opciok = [
     { szoveg: "Összes régió", ertek: "osszes" },
@@ -59,22 +53,35 @@ document.addEventListener("DOMContentLoaded", () => {
     regioValaszto.append(option);
   });
 
-  
   const novekvoGomb = document.createElement("button");
   novekvoGomb.textContent = "Terület szerint növekvő";
-  novekvoGomb.style.display = "block";
-  novekvoGomb.style.margin = "0 auto";
-  novekvoGomb.style.marginBottom = "10px";
-
+  novekvoGomb.classList.add("rendezesGomb");
 
   const csokkenoGomb = document.createElement("button");
   csokkenoGomb.textContent = "Terület szerint csökkenő";
-  csokkenoGomb.style.display = "block";
-  csokkenoGomb.style.margin = "0 auto";
+  csokkenoGomb.classList.add("rendezesGomb");
 
   vezerlo.append(regioValaszto, novekvoGomb, csokkenoGomb);
   container.append(vezerlo);
 
+  const hr2 = document.createElement("hr");
+  container.append(hr2);
+
+  const statDiv = document.createElement("div");
+  statDiv.classList.add("statisztika");
+  container.append(statDiv);
+
+  const hr3 = document.createElement("hr");
+  container.append(hr3);
+
+  const kartyakCim = document.createElement("h2");
+  kartyakCim.textContent = "Nemzeti parkok adatokkal";
+  kartyakCim.style.textAlign = "center";
+  container.append(kartyakCim);
+
+  const cardContainer = document.createElement("div");
+  cardContainer.classList.add("cards-container");
+  container.append(cardContainer);
 
 
   novekvoGomb.addEventListener("click", () => {
@@ -86,13 +93,5 @@ document.addEventListener("DOMContentLoaded", () => {
     aktualisLista = rendezCsokkeno(aktualisLista);
     parkokMegjelenitese(aktualisLista);
   });
-
-  const statDiv = document.createElement("div");
-  statDiv.classList.add("statisztika");
-  container.append(statDiv);
-
-  const cardContainer = document.createElement("div");
-  cardContainer.classList.add("cards-container");
-  container.append(cardContainer);
 
 });
