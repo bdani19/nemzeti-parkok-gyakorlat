@@ -1,5 +1,4 @@
-
-  const osszesTerulet = (lista) => {
+const osszesTerulet = (lista) => {
     let osszeg = 0;
     lista.forEach((park) => {
       osszeg += park.terulet;

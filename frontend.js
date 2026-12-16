@@ -65,6 +65,18 @@ document.addEventListener("DOMContentLoaded", () => {
   vezerlo.append(regioValaszto, novekvoGomb, csokkenoGomb);
   container.append(vezerlo);
 
+  novekvoGomb.addEventListener("click", () => {
+    aktualisLista = rendezNovekvo(aktualisLista);
+    parkokMegjelenitese(aktualisLista);
+  });
+
+  csokkenoGomb.addEventListener("click", () => {
+    aktualisLista = rendezCsokkeno(aktualisLista);
+    parkokMegjelenitese(aktualisLista);
+  });
+
+
+
   
 });
 
