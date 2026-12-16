@@ -73,3 +73,27 @@ body {
     padding: 8px;
     margin: 5px;
 }
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    border: 2px solid #b7d1c2;
+    border-radius: 12px;
+    padding: 20px;
+    background-color: #fff;
+    width: 250px;
+    color: #2b3d33;
+}
+
+.card h3 {
+    color: #1b4332;
+}
+
+.regioSzoveg {
+    color: #2d6a4f;
+}
