@@ -54,3 +54,39 @@ function szuresRegio(lista, regio) {
 
   return eredmeny;
 }
+
+function rendezNov(lista) {
+    let lista_masolat = [...lista];
+
+    for (let i = 0; i < lista_masolat.length - 1; i++) {
+        
+        for (let x = i + 1; x < lista_masolat.length; x++) {
+
+            if (lista_masolat[i].terulet > lista_masolat[x].terulet) {
+                let valt = lista_masolat[i];
+                lista_masolat[i] = lista_masolat[x];
+                lista_masolat[x] = valt;
+            }
+
+        }
+    }
+    return lista_masolat;;
+}
+
+function rendezCsokk(lista) {
+    let lista_masolat = [...lista];
+
+    for (let i = 0; i < lista_masolat.length - 1; i++) {
+        
+        for (let j = i + 1; j < lista_masolat.length; j++) {
+
+            if (lista_masolat[i].terulet < lista_masolat[j].terulet) {
+                let valt = lista_masolat[i];
+                lista_masolat[i] = lista_masolat[j];
+                lista_masolat[j] = valt;
+            }
+
+        }
+    }
+    return lista_masolat;
+}

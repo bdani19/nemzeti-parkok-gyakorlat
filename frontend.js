@@ -160,16 +160,15 @@ document.addEventListener("DOMContentLoaded", () => {
     regiErtek.textContent = legregebbiPark(lista);
     legnagyobbErtek.textContent = legnagyobbPark(lista);
   }
-
   
  novekvoGomb.addEventListener("click", () => {
-    aktualisLista = rendezNovekvo(aktualisLista);
+    aktualisLista = rendezNov(aktualisLista);
     parkok(aktualisLista);
     statisztika(aktualisLista);
   });
 
   csokkenoGomb.addEventListener("click", () => {
-    aktualisLista = rendezCsokkeno(aktualisLista);
+    aktualisLista = rendezCsokk(aktualisLista);
     parkok(aktualisLista);
     statisztika(aktualisLista);
   });
@@ -179,7 +178,6 @@ document.addEventListener("DOMContentLoaded", () => {
     parkok(aktualisLista);
     statisztika(aktualisLista);
   });
-
 
   parkok(aktualisLista);
   statisztika(aktualisLista);
