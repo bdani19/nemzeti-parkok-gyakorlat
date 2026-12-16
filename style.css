@@ -40,7 +40,36 @@ body {
     padding: 8px 15px;
     background-color: #2d6a4f;
     color: #fff;
-    border: 2px solid #1b4332;
-    border-radius: 8px;
     cursor: pointer;
+    border: 1px solid #1b4332;
+    border-radius: 8px;
+}
+
+
+.statisztika {
+    text-align: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.statisztika h2 {
+    text-align: center;
+    color: #1b4332;
+    width: 100%;
+}
+
+.statKartya {
+    background-color: #fff;
+    border: 2px solid #b7d1c2;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 15px;
+    width: 180px;
+    color: #1f3326;
+    padding: 8px;
+    margin: 5px;
 }
