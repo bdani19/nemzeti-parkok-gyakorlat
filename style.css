@@ -13,3 +13,34 @@ body {
     text-align: center;
     color: #1b4332;
 }
+
+.vezerlo {
+    background-color: #fff;
+    border: 2px solid #b7d1c2;
+    border-radius: 10px;
+    margin: 45px auto;
+    padding: 10px;
+    width: 280px;
+    text-align: center;
+}
+
+.regioValaszto {
+    display: block;
+    margin: 0 auto;
+    padding: 8px;
+    background-color: #f7faf8;
+    color: #1f3326;
+    border: 2px solid #93bea7;
+    border-radius: 8px;
+}
+
+.rendezesGomb {
+    display: block;
+    margin: 10px auto;
+    padding: 8px 15px;
+    background-color: #2d6a4f;
+    color: #fff;
+    border: 2px solid #1b4332;
+    border-radius: 8px;
+    cursor: pointer;
+}
