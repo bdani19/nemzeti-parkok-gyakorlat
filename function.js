@@ -28,3 +28,29 @@ function legregebbiPark(lista) {
     });
     return legregebbi.nev + " " + legregebbi.alapitas;
 }
+
+function legnagyobbPark(lista) {
+
+    let legnagyobb = lista[0];
+
+    lista.forEach((park) => {
+
+      if (park.terulet > legnagyobb.terulet) {
+        legnagyobb = park;
+      }
+
+    });
+    return legnagyobb.nev + " " + legnagyobb.terulet;
+}
+
+function szuresRegio(lista, regio) {
+  const eredmeny = [];
+
+  lista.forEach((park) => {
+    if (regio === "osszes" || park.regio === regio) {
+      eredmeny.push(park);
+    }
+  });
+
+  return eredmeny;
+}

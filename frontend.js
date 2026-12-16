@@ -158,7 +158,35 @@ document.addEventListener("DOMContentLoaded", () => {
     osszesErtek.textContent = osszesTerulet(lista) + " ha";
     atlagErtek.textContent = atlagTerulet(lista) + " ha";
     regiErtek.textContent = legregebbiPark(lista);
+    legnagyobbErtek.textContent = legnagyobbPark(lista);
   }
+
+  
+ novekvoGomb.addEventListener("click", () => {
+
+    aktualisLista = rendezNovekvo(aktualisLista);
+
+    parkokMegjelenitese(aktualisLista);
+    statisztikaMegjelenitese(aktualisLista);
+
+  });
+
+  csokkenoGomb.addEventListener("click", () => {
+
+    aktualisLista = rendezCsokkeno(aktualisLista);
+
+    parkokMegjelenitese(aktualisLista);
+    statisztikaMegjelenitese(aktualisLista);
+
+  });
+
+  regioValaszto.addEventListener("change", () => {
+    aktualisLista = szuresRegio(nemzetiParkok, regioValaszto.value);
+
+    parkokMegjelenitese(aktualisLista);
+    statisztikaMegjelenitese(aktualisLista);
+  });
+
 
   parkok(aktualisLista);
   statisztika(aktualisLista);
