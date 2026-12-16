@@ -14,3 +14,17 @@ function atlagTerulet(lista) {
 
     return atlag.toFixed(2);
 }
+
+function legregebbiPark(lista) {
+
+    let legregebbi = lista[0];
+
+    lista.forEach((park) => {
+
+      if (park.alapitas < legregebbi.alapitas) {
+        legregebbi = park;
+      }
+
+    });
+    return legregebbi.nev + " " + legregebbi.alapitas;
+}
