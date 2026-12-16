@@ -1,10 +1,8 @@
 function osszesTerulet(lista) {
+  let osszeg = 0;
 
-    let osszeg = 0;
-
-    lista.forEach((park) => {
-      osszeg = osszeg + park.terulet;
-    });
-
+  for (let i = 0; i < lista.length; i++) {
+        osszeg = osszeg + lista[i].terulet;
+    }
     return osszeg;
 }
