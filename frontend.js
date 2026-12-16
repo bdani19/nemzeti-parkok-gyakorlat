@@ -11,3 +11,6 @@ const nemzetiParkok = [
   { nev: "Őrségi Nemzeti Park", alapitas: 2002, terulet: 44048, regio: "Dunántúl" }
 ];
 
+const focim = document.createElement("h1");
+focim.textContent = "Nemzeti Parkok";
+document.body.append(focim);
