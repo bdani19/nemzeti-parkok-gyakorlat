@@ -6,3 +6,11 @@ function osszesTerulet(lista) {
     }
     return osszeg;
 }
+
+function atlagTerulet(lista) {
+
+    let osszeg = osszesTerulet(lista);
+    let atlag = osszeg / lista.length;
+
+    return atlag.toFixed(2);
+}

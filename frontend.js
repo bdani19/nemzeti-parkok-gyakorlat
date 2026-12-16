@@ -156,6 +156,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function statisztika(lista) {
     osszesErtek.textContent = osszesTerulet(lista) + " ha";
+    atlagErtek.textContent = atlagTerulet(lista) + " ha";
   }
 
   parkok(aktualisLista);
