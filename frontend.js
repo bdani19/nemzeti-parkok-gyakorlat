@@ -122,15 +122,35 @@ document.addEventListener("DOMContentLoaded", () => {
 
   statDiv.append(osszesKartya, atlagKartya, regiKartya, legnagyobbKartya);
 
+  let kartyak = [];
 
-  novekvoGomb.addEventListener("click", () => {
-    aktualisLista = rendezNovekvo(aktualisLista);
-    parkokMegjelenitese(aktualisLista);
-  });
+  function parkok(lista) {
+    
+    kartyak.forEach((kartya) => {
+      kartya.remove();
+    });
+    kartyak = [];
 
-  csokkenoGomb.addEventListener("click", () => {
-    aktualisLista = rendezCsokkeno(aktualisLista);
-    parkokMegjelenitese(aktualisLista);
-  });
+    lista.forEach((park) => {
+      const kartya = document.createElement("div");
+      kartya.classList.add("card");
 
+      const nev = document.createElement("h3");
+      nev.textContent = park.nev;
+
+      const alapitas = document.createElement("p");
+      alapitas.textContent = "Alapítás éve: " + park.alapitas;
+
+      const terulet = document.createElement("p");
+      terulet.textContent = "Terület: " + park.terulet + " ha";
+
+      const regio = document.createElement("span");
+      regio.textContent = "Régió: " + park.regio;
+      regio.classList.add("regioSzoveg");
+
+      kartya.append(nev, alapitas, terulet, regio);
+      cardContainer.append(kartya);
+      kartyak.push(kartya);
+    });
+  }
 });
