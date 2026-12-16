@@ -11,12 +11,62 @@ const nemzetiParkok = [
   { nev: "Őrségi Nemzeti Park", alapitas: 2002, terulet: 44048, regio: "Dunántúl" }
 ];
 
-const foCim = document.createElement("h1");
-foCim.textContent = "Nemzeti Parkok";
-document.body.append(foCim);
 
-const alCim = document.createElement("h2");
-alCim.textContent = "Interaktív elemző és adatlap";
-document.body.append(alCim);
+document.addEventListener("DOMContentLoaded", () => { 
+  
+  let aktualisLista = [...nemzetiParkok];
+  
+  const container = document.createElement("div");
+  container.classList.add("container");
+  document.body.append(container);
+
+  const foCim = document.createElement("h1");
+  foCim.textContent = "Magyarország Nemzeti Parkjai";
+  foCim.style.textAlign = "center";
+  container.append(foCim);
+
+  const alCim = document.createElement("h3");
+  alCim.textContent = "Interaktív elemző és adatlap";
+  alCim.style.textAlign = "center";
+  container.append(alCim)
+
+  const vezerlo = document.createElement("div");
+  vezerlo.classList.add("vezerlo");
+
+  const regioValaszto = document.createElement("select");
+  regioValaszto.style.display = "block";
+  regioValaszto.style.margin = "0 auto"
+  const opciok = [
+    { szoveg: "Összes régió", ertek: "osszes" },
+    { szoveg: "Alföld", ertek: "Alföld" },
+    { szoveg: "Dunántúl", ertek: "Dunántúl" },
+    { szoveg: "Északi-középhegység", ertek: "Északi-középhegység" }
+  ];
+
+  opciok.forEach((oAdat) => {
+    const option = document.createElement("option");
+    option.value = oAdat.ertek;
+    option.textContent = oAdat.szoveg;
+    regioValaszto.append(option);
+  });
+
+  
+  const novekvoGomb = document.createElement("button");
+  novekvoGomb.textContent = "Terület szerint növekvő";
+  novekvoGomb.style.display = "block";
+  novekvoGomb.style.margin = "0 auto";
+
+
+  const csokkenoGomb = document.createElement("button");
+  csokkenoGomb.textContent = "Terület szerint csökkenő";
+  csokkenoGomb.style.display = "block";
+  csokkenoGomb.style.margin = "0 auto";
+
+  vezerlo.append(regioValaszto, novekvoGomb, csokkenoGomb);
+  container.append(vezerlo);
+
+  
+});
+
 
 
